@@ -1,3 +1,6 @@
-# Avengers Repo
+### Avengers Repo
 
 Welcome to the Avengers wiki!
+
+### Instalación
+[Instalación](Instalacion)
